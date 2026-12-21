@@ -1,0 +1,28 @@
+{
+  "css": {
+    "hr field group": ".oxd-input-group",
+    "hr field error": ".oxd-input-field-error-message",
+    "hr select": ".oxd-select-text",
+    "hr select value": ".oxd-select-text-input",
+    "hr autocomplete": ".oxd-autocomplete-text-input input",
+    "hr notice": ".oxd-toast",
+    "hr alert": ".oxd-alert",
+    "hr user menu": ".oxd-userdropdown-tab",
+    "hr user name": ".oxd-userdropdown-name",
+    "hr main menu": "nav[aria-label=\"Sidepanel\"]",
+    "hr top menu": "nav[aria-label=\"Topbar Menu\"]",
+    "hr top menu item": ".oxd-topbar-body-nav-tab-item",
+    "hr table": "[role=\"table\"], table",
+    "hr row": "[role=\"row\"], tbody tr",
+    "hr row delete": "button:has(i.bi-trash)",
+    "hr row edit": "button:has(i.bi-pencil-fill)",
+    "hr dialog": ".orangehrm-dialog-popup, [role=\"document\"]",
+    "hr directory card": ".orangehrm-directory-card",
+    "hr directory card name": ".orangehrm-directory-card-header",
+    "hr timesheet": ".orangehrm-timesheet-table",
+    "hr timesheet editable": ".orangehrm-timesheet-table.--editable",
+    "hr field label": ".oxd-input-group__label-wrapper label",
+    "hr leave balance": ".orangehrm-leave-balance-text"
+  },
+  "xpath": {}
+}
