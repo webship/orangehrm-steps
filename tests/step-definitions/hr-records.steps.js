@@ -139,7 +139,7 @@ async function dayColumn(world, table, day) {
 /**
  * Log hours in the timesheet open for editing: the row of the project (made from the first empty row, or a new one,
  * when the project has none yet), its activity, then the hours in the column of the day. The project is picked from
- * the names the type-ahead box offers ("Northwind Partners - Payroll Revamp" holds "Payroll Revamp").
+ * the names the type-ahead box offers ("Harbor Tech Partners - Payroll Revamp" holds "Payroll Revamp").
  *
  * Example #1: When I log "8:00" hours on "Mon" for the project "Payroll Revamp" and the activity "Development"
  * Example #2: When I log "4:30" hours on "Tue" for the project "Payroll Revamp" and the activity "Development"
@@ -186,7 +186,7 @@ When(/^(?:I |we )*log "([^"]*)" hours on "([^"]*)" for the project "([^"]*)" and
  * Example #1: When I remove the timesheet row "Payroll Revamp"
  * Example #2: And we remove the timesheet row "Payroll Revamp"
  * Example #3: When remove the timesheet row "Payroll Revamp"
- * Example #4: When I remove the timesheet row "Northwind Partners - Payroll Revamp"
+ * Example #4: When I remove the timesheet row "Harbor Tech Partners - Payroll Revamp"
  * Example #5: Then I remove the timesheet row "Payroll Revamp"
  */
 When(/^(?:I |we )*remove the timesheet row "([^"]*)"$/, async function (project) {

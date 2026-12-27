@@ -268,7 +268,7 @@ project of type `php` served by Apache, PHP 8.3, MariaDB, each container capped 
    period, the employees Sam Supervisor, Emma Employee, Lina Hart, Omar Haddad and Noor Saleh, the accounts
    `supervisor` and `employee`, Sam as Emma's supervisor, the job title "Software Engineer", the employment status
    "Full-Time", the leave type "Webship Annual" with 12 days for Emma in this and the next leave period, every day
-   a working day, the customer "Northwind Partners" with the project "Payroll Revamp" and its activity "Development",
+   a working day, the customer "Harbor Tech Partners" with the project "Payroll Revamp" and its activity "Development",
    and the vacancy "Junior Developer" with Sam as its hiring manager.
 
 The test data tool ships in the npm package too (`site/`): the Webship Workspace's builder takes it from there.
