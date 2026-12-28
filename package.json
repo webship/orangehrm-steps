@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/orangehrm-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for the open-source HR system, a pack for webship-js (Playwright and Cucumber): login and logout, employees with their personal details, the employee list and its search, leave (apply, approve, the balance), timesheets, the system users list, recruitment (a candidate for a vacancy) and the directory. Its select and autocomplete widgets are chosen the way a person chooses them. What a scenario makes is removed at its end.",
   "main": "tests/step-definitions/hr-helpers.js",
   "files": [
@@ -64,11 +64,11 @@
     "node": ">= 24.0"
   },
   "peerDependencies": {
-    "webship-js": "^2.0.22"
+    "webship-js": "^2.0.25"
   },
   "devDependencies": {
     "tsx": "^4.23.0",
-    "webship-js": "^2.0.22"
+    "webship-js": "^2.0.25"
   },
   "overrides": {
     "@cucumber/cucumber": "^12"
