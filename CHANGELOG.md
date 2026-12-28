@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1 (2026-12-28)
+
+- The demo data uses an invented customer name (#4).
+- Needs webship-js ^2.0.25.
+
 ## 2.0.0 (2026-12-21)
 
 - First release: step definitions for HR sites made with OrangeHRM Starter 5.x: the session and the menus of each
